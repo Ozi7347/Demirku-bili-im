@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="DEMİRKUŞ BİLİŞİM - Telefon, elektronik, kamera güvenlik ve ses sistemleri. Midyat, Mardin.">
+<meta name="theme-color" content="#080d18">
+<title>DEMİRKUŞ BİLİŞİM | Teknoloji ve Güvenlik</title>
+<style>
+:root{--bg:#080d18;--panel:#111b2b;--gold:#e7b84b;--muted:#aab5c6;--white:#f7f8fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(8,13,24,.94);backdrop-filter:blur(12px);border-bottom:1px solid #263246}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:1px}.logo{width:43px;height:43px;border:2px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold);font-size:22px}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:3px;font-weight:600}
+nav{display:flex;gap:22px;color:#d5dbea;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{padding:88px 0 76px;background:radial-gradient(ellipse at 80% 20%,#233451 0,transparent 42%),linear-gradient(135deg,#0b1424,#080d18 65%)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(40px,6vw,70px);line-height:1.04;margin:15px 0 20px;letter-spacing:-2px}
+h1 span{color:var(--gold)}.lead{color:#bdc7d6;font-size:18px;max-width:590px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:9px;font-weight:800;border:1px solid var(--gold);transition:.2s}
+.btn.primary{background:var(--gold);color:#101522}.btn.secondary{color:var(--white)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero-art{min-height:330px;border:1px solid #33425a;border-radius:28px;background:linear-gradient(145deg,#18263d,#0d1524);display:grid;place-items:center;position:relative;overflow:hidden}
+.orbit{width:230px;height:230px;border:1px solid #64728a;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 70px #d6a63a22}
+.orbit:before{content:"";position:absolute;width:290px;height:290px;border:1px dashed #64728a66;border-radius:50%}
+.device{font-size:88px;filter:drop-shadow(0 12px 22px #0008)}
+.float{position:absolute;background:#202e43;border:1px solid #465873;padding:10px 14px;border-radius:12px;color:#f4d58c;font-size:13px;font-weight:700}
+.f1{top:35px;left:25px}.f2{right:22px;bottom:45px}
+section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}
+h2{font-size:clamp(29px,4vw,42px);margin:0 0 10px}.section-head p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid #26364d;border-radius:17px;padding:24px;min-height:220px;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:#b88d38}.ico{font-size:35px}.card h3{margin:15px 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about{background:#0d1523;border-top:1px solid #1e2b3e;border-bottom:1px solid #1e2b3e}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+.feature{display:flex;gap:13px;margin:17px 0;color:#d7dfeb}.check{color:var(--gold);font-weight:900}
+.contact-box{background:linear-gradient(135deg,#17253a,#101827);border:1px solid #3b4b62;border-radius:22px;padding:32px}
+.contact-row{padding:13px 0;border-bottom:1px solid #334155;color:#dbe3ef}.contact-row:last-child{border:0}
+footer{padding:28px 0;color:#8f9caf;font-size:13px;border-top:1px solid #263246}
+.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.wa{position:fixed;right:18px;bottom:18px;background:#20c66b;color:#06170d;font-weight:900;padding:14px 18px;border-radius:30px;box-shadow:0 8px 30px #0007;z-index:8}
+@media(max-width:800px){nav{display:none}.hero{padding:60px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{min-height:270px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.card{min-height:auto}.contact-box{padding:23px}.hero-art{min-height:230px}.device{font-size:70px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#anasayfa"><span class="logo">D</span><span>DEMİRKUŞ<small>BİLİŞİM</small></span></a>
+<nav><a href="#anasayfa">Ana Sayfa</a><a href="#hizmetler">Hizmetler</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav>
+</div></header>
+<main>
+<section class="hero" id="anasayfa"><div class="wrap hero-grid">
+<div><div class="eyebrow">TEKNOLOJİ • GÜVENLİK • ÇÖZÜM</div><h1>Teknolojide<br><span>güvenilir</span> adres.</h1>
+<p class="lead">Telefon ve elektronik ürünlerden kamera güvenlik ve ses sistemlerine kadar teknoloji ihtiyaçlarınız için DEMİRKUŞ BİLİŞİM yanınızda.</p>
+<div class="actions"><a class="btn primary" href="#hizmetler">Hizmetlerimizi keşfet</a><a class="btn secondary" href="https://wa.me/905054469347" target="_blank" rel="noopener">WhatsApp ile ulaş</a></div></div>
+<div class="hero-art"><span class="float f1">Akıllı teknoloji</span><div class="orbit"><div class="device">📱</div></div><span class="float f2">Güvenlik çözümleri</span></div>
+</div></section>
+<section id="hizmetler"><div class="wrap"><div class="section-head"><div class="eyebrow">NELER SUNUYORUZ?</div><h2>Hizmetlerimiz</h2><p>İhtiyacınıza uygun teknoloji ve güvenlik çözümleri için bizimle iletişime geçin.</p></div>
+<div class="cards">
+<article class="card"><div class="ico">📱</div><h3>Telefon</h3><p>Telefon ve mobil teknoloji ürünleri hakkında bilgi ve destek.</p></article>
+<article class="card"><div class="ico">💻</div><h3>Elektronik</h3><p>Elektronik eşya ve teknoloji ihtiyaçlarınıza yönelik çözümler.</p></article>
+<article class="card"><div class="ico">📹</div><h3>Kamera Güvenlik</h3><p>İş yeri, ev ve farklı alanlar için kamera güvenlik sistemleri.</p></article>
+<article class="card"><div class="ico">🔊</div><h3>Ses Sistemleri</h3><p>İhtiyacınıza uygun ses sistemi seçenekleri ve kurulum çözümleri.</p></article>
+</div></div></section>
+<section class="about" id="hakkimizda"><div class="wrap about-grid">
+<div><div class="eyebrow">DEMİRKUŞ BİLİŞİM</div><h2>Teknolojiye açılan<br>güvenilir kapınız.</h2><p class="muted">Amacımız, teknoloji ihtiyaçlarınızda doğru ürünü ve uygun çözümü bulmanıza yardımcı olmak. Sorularınız ve talepleriniz için bize ulaşabilirsiniz.</p>
+<div class="feature"><span class="check">✓</span> Telefon ve elektronik ürünler</div><div class="feature"><span class="check">✓</span> Kamera ve güvenlik sistemleri</div><div class="feature"><span class="check">✓</span> Ses sistemleri</div><div class="feature"><span class="check">✓</span> İletişim ve destek</div></div>
+<div class="contact-box" id="iletisim"><div class="eyebrow">BİZE ULAŞIN</div><h2>İletişim</h2>
+<div class="contact-row"><strong>İşletme</strong><br>DEMİRKUŞ BİLİŞİM</div><div class="contact-row"><strong>Konum</strong><br>Midyat / Mardin</div><div class="contact-row"><strong>Telefon / WhatsApp</strong><br><a href="tel:+905054469347">0505 446 9347</a></div>
+<div class="actions"><a class="btn primary" href="https://wa.me/905054469347" target="_blank" rel="noopener">WhatsApp'tan yaz</a><a class="btn secondary" href="tel:+905054469347">Hemen ara</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 DEMİRKUŞ BİLİŞİM. Tüm hakları saklıdır.</span><span>Midyat / Mardin</span></div></footer>
+<a class="wa" href="https://wa.me/905054469347" target="_blank" rel="noopener">WhatsApp</a>
+</body></html>
